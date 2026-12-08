@@ -1,6 +1,7 @@
-def main():
-    print("Hello, GitHub!")
+print("Hello, GitHub!")
+n=aman
+l=sai
+num=05
 
 
-if __name__ == "__main__":
-    main()
+
